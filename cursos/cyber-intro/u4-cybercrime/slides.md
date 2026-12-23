@@ -205,7 +205,7 @@ Más de **40 ordenamientos** con figuras ligadas a la tecnología; el cuadro del
 | Seguridad pública | Como sistema del Estado | 4 a 10 a (conocer, copiar o usar) | 4 a 10 a |
 | Sistema financiero | 6 m a 4 a | 3 m a 2 a | 3 m a 4 a |
 
-+ hasta la mitad si hay provecho (211 bis 7). Texto vigente: última reforma DOF 13-03-2026.
++ hasta la mitad si hay provecho (211 bis 7). Texto vigente: última reforma DOF 13-11-2026.
 
 <!--
 Dos trampas: el sistema tiene que estar "protegido por algún mecanismo de seguridad", y el empleado que

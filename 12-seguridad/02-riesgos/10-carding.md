@@ -138,7 +138,7 @@ El carding existe desde hace años y sigue siendo rentable, pero es prevenible c
 - Banco de México. (2018, 22 de mayo). *Puntos importantes sobre la situación actual del SPEI*. https://www.banxico.org.mx/spei/d/%7BB806F1E8-686D-B9F1-0452-EC375543C801%7D.pdf
 - Banco de México. (2018, 29 de agosto). *Reporte de análisis forenses: Versión pública*. https://www.banxico.org.mx/spei/d/%7B4A977A24-0889-3F24-A717-DF9DBBA118C1%7D.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley de Instituciones de Crédito*. https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de marzo de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de noviembre de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros. (2019, 26 de julio). ¡Cuidado! fraudes al por mayor. *Proteja su Dinero*. https://revista.condusef.gob.mx/usuario-inteligente/que-hay-de-nuevo/2019/07/cuidado-fraudes-al-por-mayor/
 - Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros. (2019, 3 de junio). Carding y bineros otra forma de hackeo. *Proteja su Dinero*. https://revista.condusef.gob.mx/usuario-inteligente/que-hay-de-nuevo/2019/06/carding-y-bineros-otra-forma-de-hackeo/
 - HackWise. (2022, 10 de junio). *Así clonan tus tarjetas de crédito y débito (cazando skimmers)* [Video]. YouTube. https://youtu.be/dnd4fYeZu58

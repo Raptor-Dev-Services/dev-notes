@@ -172,7 +172,7 @@ El cyberbullying muestra cómo los defectos del mundo físico se trasladan al di
 ## Referencias
 
 - Argentina Cibersegura. (s. f.). *¿Qué es el ciberbullying?* [Infografía]. https://www.argentinacibersegura.org/admin/resources/files/consejos/68/3-Ciberbullying-Alta__4_.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de marzo de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de noviembre de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley General de Acceso de las Mujeres a una Vida Libre de Violencias*. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf
 - Instituto Nacional de Estadística y Geografía. (2026). *Módulo sobre Ciberacoso (MOCIBA) 2025: Presentación de resultados*. https://www.inegi.org.mx/contenidos/programas/mociba/2025/doc/mociba2025_resultados.pdf
 - Rodríguez, L. (2020). *El ciberbullying como desencadenante de depresión en adolescentes*. Facultad de Psicología, Universidad de la República. https://sifp.psico.edu.uy/el-ciberbullying-como-desencadenante-de-depresi%C3%B3n-en-adolescentes

@@ -47,7 +47,7 @@ Lo que entrega la herramienta se **verifica**: una cita, una cifra o una ley que
 
 ## Propiedad intelectual y licencias
 
-La Ley Federal del Derecho de Autor (última reforma DOF 14-05-2026) establece, entre otras cosas:
+La Ley Federal del Derecho de Autor (última reforma DOF 18-12-2026) establece, entre otras cosas:
 
 - **Autor** es la persona física que ha creado una obra literaria y artística (art. 12).
 - Los programas de computación, incluidos los de inteligencia artificial, se protegen en los mismos términos que las obras literarias (art. 102).
@@ -94,7 +94,7 @@ El detalle técnico (inyección de prompts, defensas en capas, topes de gasto) e
 | Reglamento (UE) 2024/1689, modificado por el Reglamento (UE) 2026/1744 | Clasifica por riesgo. Prohibiciones (art. 5) y alfabetización (art. 4) desde 2025; transparencia (art. 50) desde el 2 de agosto de 2026; alto riesgo del anexo III desde el 2 de diciembre de 2027. Alcanza a quien use resultados en la Unión (art. 2) |
 | NIST AI RMF 1.0 (2023) | Marco voluntario: Govern, Map, Measure, Manage |
 | LFPDPPP y LGPDPPSO (México, DOF 14-11-2025) | Principios, finalidad y consentimiento; oposición al tratamiento automatizado (arts. 26, fr. II, y 41, fr. II) |
-| LFDA (México, DOF 14-05-2026) | Programas de computación, incluidos los de IA (art. 102); imagen y voz y resultados generados por IA (art. 87) |
+| LFDA (México, DOF 18-12-2026) | Programas de computación, incluidos los de IA (art. 102); imagen y voz y resultados generados por IA (art. 87) |
 
 México no tiene, a noviembre de 2026, una ley general de IA publicada: el texto vigente de la Constitución (última reforma DOF 07-10-2026) no menciona la IA y una iniciativa para facultar al Congreso a legislar en la materia se recibió el 5 de agosto de 2026 (Gaceta Parlamentaria, 17-08-2026). Se verifica el estado el día de la consulta.
 
@@ -174,7 +174,7 @@ Criterio de calidad: **cada regla se puede comprobar.** Alguien debe poder mirar
 - Reglamento (UE) 2016/679 (RGPD), art. 5.
 - Ley Federal de Protección de Datos Personales en Posesión de los Particulares, última reforma DOF 14-11-2025, arts. 2, 12 y 26.
 - Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, última reforma DOF 14-11-2025, art. 41.
-- Ley Federal del Derecho de Autor, última reforma DOF 14-05-2026, arts. 12, 87, 102 y 103.
+- Ley Federal del Derecho de Autor, última reforma DOF 18-12-2026, arts. 12, 87, 102 y 103.
 - Constitución Política de los Estados Unidos Mexicanos, texto vigente, última reforma DOF 07-10-2026, art. 73. Gaceta Parlamentaria, Cámara de Diputados, año XXIX, núm. 7105, 17-08-2026.
 - NIST (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1
 - OWASP (2024). *OWASP Top 10 for LLM Applications 2025*: LLM02, LLM06 y LLM09.

@@ -221,7 +221,7 @@ Ley de la Guardia Nacional, artículo 9, fracción XXXVII (nueva ley, DOF 16-07-
 >
 > XXXVII. Realizar acciones de vigilancia, identificación, monitoreo y rastreo en la red pública de Internet sobre sitios web, con el fin de prevenir conductas delictivas;
 
-Desde 2021, la difusión de contenido íntimo sin consentimiento, que el tema incluye entre las formas de acoso, tiene tipo penal federal propio (la reforma conocida como Ley Olimpia). Código Penal Federal, artículo 199 Octies (texto vigente, última reforma DOF 13-03-2026):
+Desde 2021, la difusión de contenido íntimo sin consentimiento, que el tema incluye entre las formas de acoso, tiene tipo penal federal propio (la reforma conocida como Ley Olimpia). Código Penal Federal, artículo 199 Octies (texto vigente, última reforma DOF 13-11-2026):
 
 > Artículo 199 Octies.- Comete el delito de violación a la intimidad sexual, aquella persona que divulgue, comparta, distribuya o publique imágenes, videos o audios de contenido íntimo sexual de una persona que tenga la mayoría de edad, sin su consentimiento, su aprobación o su autorización.
 >
@@ -258,7 +258,7 @@ El tema cierra con la idea de que ninguna pieza basta sola: hay que actualizar l
 - Banco de México. (2018). *Información sobre los ataques a participantes del Sistema de Pagos Electrónicos Interbancarios (SPEI)* [Extracto del Informe trimestral enero-marzo 2018, recuadro 6]. https://www.banxico.org.mx/publicaciones-y-prensa/informes-trimestrales/recuadros/%7B86A498AE-5F8A-57CE-2C11-B5059AB9EB20%7D.pdf
 - Banco de México. (2018, 22 de mayo). *Puntos importantes sobre la situación actual del SPEI*. https://www.banxico.org.mx/spei/d/%7BB806F1E8-686D-B9F1-0452-EC375543C801%7D.pdf
 - Banco de México. (2019). *Informe anual sobre las infraestructuras de los mercados financieros 2018*. https://www.banxico.org.mx/publicaciones-y-prensa/informe-anual-sobre-las-infraestructuras-de-los-me/%7B47E2C88D-F4B1-1D34-2913-8E25F249E6F1%7D.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-03-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-11-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley de la Guardia Nacional* [Nueva ley DOF 16-07-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGN.pdf
 - Instituto Nacional de Estadística y Geografía. (2025). *Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024* [Comunicado]. https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/endutih/ENDUTIH_24_RR.pdf
 - Instituto Nacional de Estadística y Geografía. (2026a). *ENDUTIH 2025. Reporte de resultados* (16 de junio de 2026). https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf

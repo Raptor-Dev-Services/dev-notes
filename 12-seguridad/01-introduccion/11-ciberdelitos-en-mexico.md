@@ -35,7 +35,7 @@ Sus características más citadas: son conductas de cuello blanco, de oportunida
 
 ## El Código Penal Federal
 
-El Estado mexicano reconoció la necesidad de regular estas conductas y abrió un apartado específico, pero la regulación sigue siendo incipiente. El núcleo federal está en el Título Noveno del Código Penal Federal (CPF), "Revelación de secretos y acceso ilícito a sistemas y equipos de informática", cuyo capítulo II se agregó en 1999. El texto vigente, con última reforma del 13 de marzo de 2026, dice:
+El Estado mexicano reconoció la necesidad de regular estas conductas y abrió un apartado específico, pero la regulación sigue siendo incipiente. El núcleo federal está en el Título Noveno del Código Penal Federal (CPF), "Revelación de secretos y acceso ilícito a sistemas y equipos de informática", cuyo capítulo II se agregó en 1999. El texto vigente, con última reforma del 13 de noviembre de 2026, dice:
 
 > Artículo 211 bis 1.- Al que sin autorización modifique, destruya o provoque pérdida de información contenida en sistemas o equipos de informática protegidos por algún mecanismo de seguridad, se le impondrán de seis meses a dos años de prisión y de cien a trescientos días multa.
 > Al que sin autorización conozca o copie información contenida en sistemas o equipos de informática protegidos por algún mecanismo de seguridad, se le impondrán de tres meses a un año de prisión y de cincuenta a ciento cincuenta días multa.
@@ -91,16 +91,16 @@ El CPF ordena los delitos por el bien jurídico que protegen, no por el medio. P
 
 > Artículo 254 bis 1. Se sancionará con prisión de uno a tres años y con quinientos a cinco mil días de multa, a quien por sí o por interpósita persona, en la práctica de una visita de verificación, por cualquier medio altere, destruya o perturbe de forma total o parcial documentos, imágenes o archivos electrónicos que contengan información o datos, con el objeto de desviar, obstaculizar o impedir la investigación de un posible hecho delictuoso o la práctica de la diligencia administrativa.
 
-> Artículo 424 bis.- Se impondrá prisión de tres a diez años y de dos mil a veinte mil días multa:
-> I. A quien produzca, reproduzca, introduzca al país, almacene, transporte, distribuya, venda o arriende copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, en forma dolosa, con fin de especulación comercial y sin la autorización que en los términos de la citada Ley deba otorgar el titular de los derechos de autor o de los derechos conexos.
+> Artículo 424 Bis.- Se impondrá prisión de cuatro a diez años y de dos mil a veinte mil días multa:
+> I. A quien produzca, reproduzca, introduzca al país, exporte, almacene, transporte, distribuya, venda o arriende, a escala comercial, copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, sin la autorización que en los términos de la citada Ley deba otorgar el titular del derecho de autor o de los derechos conexos.
 > [...]
-> II. A quien fabrique con fin de lucro un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, o
+> II. A quien fabrique, a escala comercial, un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, sin perjuicio de la pena que corresponda por otros delitos, o
 
-> Artículo 426.- Se impondrá prisión de seis meses a cuatro años y de trescientos a tres mil días multa, en los casos siguientes:
-> I. A quien fabrique, modifique, importe, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
-> II. A quien realice con fines de lucro cualquier acto con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
+> Artículo 426.- Se impondrá prisión de tres a siete años y de mil a diez mil días multa, en los casos siguientes:
+> I. A quien fabrique, modifique, introduzca al país, exporte, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
+> II. A quien realice cualquier acto, a escala comercial, con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;
 
-> **Actualización al 2026:** los artículos 199 Octies a 199 Decies se agregaron al CPF el 1 de junio de 2021, con la reforma conocida como Ley Olimpia, que no es una ley aparte sino un conjunto de reformas para reconocer la violencia digital. El 199 Decies aumenta la pena hasta en una mitad cuando el autor es o fue pareja de la víctima, es servidor público, actúa con fines de lucro, o cuando la víctima atenta contra su vida a consecuencia del delito. El artículo 426 se reformó el 1 de julio de 2020 y ahora también castiga modificar esos dispositivos y descifrar señales de cable.
+> **Actualización al 2026:** los artículos 199 Octies a 199 Decies se agregaron al CPF el 1 de junio de 2021, con la reforma conocida como Ley Olimpia, que no es una ley aparte sino un conjunto de reformas para reconocer la violencia digital. El 199 Decies aumenta la pena hasta en una mitad cuando el autor es o fue pareja de la víctima, es servidor público, actúa con fines de lucro, o cuando la víctima atenta contra su vida a consecuencia del delito. El artículo 426 se reformó el 1 de julio de 2020 y ahora también castiga modificar esos dispositivos y descifrar señales de cable. La reforma del 13 de noviembre de 2026 subió las penas de los artículos 424 bis y 426 y cambió el fin de lucro o de especulación por la "escala comercial", que define el artículo 430.
 
 ### Un error común: el "robo de datos"
 
@@ -230,7 +230,7 @@ Las lecturas del tema invitan a un análisis crítico de las conductas cometidas
 - Álvarez, R. (2017, 11 de agosto). Se presenta el primer caso de falsificación de GPS: una nueva forma de ataque electrónico. *Xataka*. https://www.xataka.com/seguridad/se-presenta-el-primer-caso-de-falsificacion-de-gps-una-nueva-forma-de-ataque-electronico
 - Asociación de Internet MX. (2024). *20 Estudio sobre los hábitos de usuarios de internet en México 2024*. https://irp.cdn-website.com/81280eda/files/uploaded/20_Ha-bitos_de_Usuarios_de_Internet_en_Me-xico_2024_VP.pdf
 - Baltazar, E. (2018, 4 de agosto). "La Compañía", la increíble historia de los bandidos mexicanos que se convirtieron en espías para Estados Unidos mucho antes de la CIA. *Infobae*. https://www.infobae.com/america/mexico/2018/08/04/la-compania-la-increible-historia-de-los-bandidos-mexicanos-que-se-convirtieron-en-espias-para-estados-unidos-mucho-antes-de-la-cia/
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (Última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (Última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley General de Acceso de las Mujeres a una Vida Libre de Violencia* (Última reforma DOF 15-01-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* (DOF 20-03-2025, última reforma DOF 14-11-2025). https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
 - Congreso del Estado de Sinaloa. (2018). *Código Penal para el Estado de Sinaloa*. http://www.congresosinaloa.gob.mx/images/congreso/leyes/zip/codigo_penal_12-feb-2018.pdf

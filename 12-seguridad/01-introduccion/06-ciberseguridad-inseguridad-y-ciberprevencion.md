@@ -205,7 +205,7 @@ Material opcional de la unidad, útil para profundizar:
 - Arenas, G. (2018, 24 de abril). Google sabe más de ti que tu propia madre. *GQ España*. https://www.revistagq.com/noticias/tecnologia/articulos/datos-que-google-sabe/28869
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* (DOF 20-03-2025, última reforma DOF 14-11-2025). https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026a). *Constitución Política de los Estados Unidos Mexicanos* (última reforma DOF 07-10-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026b). *Código Penal Federal* (última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026b). *Código Penal Federal* (última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026c). *Ley Federal del Trabajo* (última reforma DOF 14-05-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf
 - ComputerHoy. (2015). *¿Qué es Anonymous?* [Video]. YouTube. https://youtu.be/DDC4SPhkWZg
 - Cortés, D., y Garzón, T. (2017). *El ciberactivismo en las revoluciones posmodernas*.

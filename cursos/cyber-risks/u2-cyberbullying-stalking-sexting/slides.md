@@ -350,7 +350,7 @@ Búscate de vez en cuando: lo que tú encuentras de ti, lo encuentra cualquiera.
 | Estados Unidos | 18 U.S.C. § 2261A: acecho con servicios de comunicación electrónica que causa miedo o angustia |
 | España | Código Penal, art. 172 ter, desde 2015: acoso insistente y reiterado, también por medios de comunicación |
 
-Fuentes: Código Penal Federal (última reforma, DOF 13 de marzo de 2026); LGAMVLV; U.S. Code; BOE.
+Fuentes: Código Penal Federal (última reforma, DOF 13 de noviembre de 2026); LGAMVLV; U.S. Code; BOE.
 
 ---
 
@@ -447,7 +447,7 @@ ayuda funciona y que quien la pide no es culpable. 5 minutos.
 | Producir, ofrecer o difundir contenido sexual de menores de 18 años | CPF, art. 202 | 7 a 12 años |
 | Violencia digital | LGAMVLV | El ministerio público o el juez pueden ordenar a las plataformas retirar el contenido |
 
-Fuente: Código Penal Federal (última reforma, DOF 13 de marzo de 2026); LGAMVLV.
+Fuente: Código Penal Federal (última reforma, DOF 13 de noviembre de 2026); LGAMVLV.
 
 <!--
 Insistir: el art. 202 aplica aunque sea el propio menor quien envió su imagen. Esa es la línea delgada

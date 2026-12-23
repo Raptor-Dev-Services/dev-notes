@@ -152,7 +152,7 @@ Esta materia arma el vocabulario y el panorama. Las siguientes entran en detalle
 Las de cada tema están al final de cada nota. Estas son las que sostienen la presentación general:
 
 - American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://apastyle.apa.org/products/publication-manual-7th-edition
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Comisión Nacional de los Derechos Humanos e Instituto Nacional de Estudios Históricos de las Revoluciones de México. (2015). *Derecho humano de acceso a la información*. https://web.archive.org/web/20260613060942/https://constitucion1917.gob.mx/work/models/Constitucion1917/Resource/1350/DH_Acceso_Informacion.pdf
 - Organización para la Cooperación y el Desarrollo Económicos. (2016). *Proyecto OCDE/G20 de Erosión de la Base Imponible y Traslado de Beneficios: nota explicativa. Informes finales 2015*. https://www.oecd.org/es/publications/proyecto-beps-nota-explicativa_9789264263567-es
 - Rodríguez, C. y Gil, S. (2014). *Ética y TIC*. CEAPAT-IMSERSO. http://www.ceapat.es/InterPresent1/groups/imserso/documents/binario/eticaytic.pdf

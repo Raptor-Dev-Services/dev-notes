@@ -79,7 +79,7 @@ Actualización al 2026: la multa del artículo 139 ya no se expresa en días mul
 
 El sabotaje es el tipo penal en el que encaja lo que el medio técnico llama **denegación de servicio**: saturar los servidores que alojan los sitios de una dependencia o de un servicio público hasta dejarlos fuera de línea.
 
-Código Penal Federal, artículo 140 (texto vigente, última reforma DOF 13-03-2026):
+Código Penal Federal, artículo 140 (texto vigente, última reforma DOF 13-11-2026):
 
 > Artículo 140.- Se impondrá pena de dos a veinte años de prisión y multa de mil a cincuenta mil pesos, al que dañe, destruya, perjudique o ilícitamente entorpezca vías de comunicación, servicios públicos, funciones de las dependencias del Estado, organismos públicos descentralizados, empresas de participación estatal, órganos constitucionales autónomos o sus instalaciones; plantas siderúrgicas, eléctricas o de las industrias básicas; centros de producción o distribución de artículos de consumo necesarios de armas, municiones o implementos bélicos, con el fin de trastornar la vida económica del país o afectar su capacidad de defensa.
 >
@@ -258,13 +258,13 @@ Las **operaciones con recursos de procedencia ilícita** (art. 400 Bis, de cinco
 
 ## Derechos de autor
 
-La venta y distribución por internet de obras protegidas, desde libros hasta audio y video, es uno de los problemas de mayor impacto económico. El artículo 424 bis castiga con tres a diez años a quien reproduce, distribuye o vende copias de obras protegidas con fin de especulación comercial y sin autorización, y a quien provee los insumos para hacerlo. Su fracción II interesa en especial al informático.
+La venta y distribución por internet de obras protegidas, desde libros hasta audio y video, es uno de los problemas de mayor impacto económico. El artículo 424 bis castiga con cuatro a diez años a quien reproduce, distribuye o vende, a escala comercial y sin autorización, copias de obras protegidas, y a quien provee los insumos para hacerlo. Su fracción II interesa en especial al informático.
 
 Código Penal Federal, artículo 424 bis, fracción II (texto vigente):
 
-> II. A quien fabrique con fin de lucro un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, o
+> II. A quien fabrique, a escala comercial, un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, sin perjuicio de la pena que corresponda por otros delitos, o
 
-Actualización al 2026: la reforma de 2020 (DOF 01-07-2020) agregó una fracción III que castiga grabar o copiar una película exhibida en una sala de cine sin autorización.
+Actualización al 2026: la reforma de 2020 (DOF 01-07-2020) agregó una fracción III que castiga grabar o copiar una película exhibida en una sala de cine sin autorización. La del 13 de noviembre de 2026 subió la pena mínima de tres a cuatro años y cambió el fin de lucro por la "escala comercial" (art. 430).
 
 ## Cierre
 
@@ -291,7 +291,7 @@ Aquí solo se revisaron los tipos más frecuentes, y aun así casi cualquier del
 
 ## Referencias
 
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-03-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-11-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión* [Nueva ley DOF 28-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPISDME.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Constitución Política de los Estados Unidos Mexicanos* [Última reforma DOF 07-10-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Código Nacional de Procedimientos Penales* [Última reforma DOF 28-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf

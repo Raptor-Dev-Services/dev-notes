@@ -129,7 +129,7 @@ Sus métodos:
 - **Doxing.** Robar y publicar información comprometedora de personas públicas para presionarlas a actuar como quiere el grupo.
 - **Hackeo y exposición.** Robar y divulgar información confidencial de una empresa o institución para extorsionarla o dañar su reputación y sus finanzas.
 
-En el Código Penal Federal, el sabotaje en sentido estricto exige un fin específico (trastornar la vida económica del país o afectar su defensa), y la alteración de información en equipos protegidos tiene su propio tipo. Los dos artículos, en su texto vigente (última reforma DOF 13-03-2026):
+En el Código Penal Federal, el sabotaje en sentido estricto exige un fin específico (trastornar la vida económica del país o afectar su defensa), y la alteración de información en equipos protegidos tiene su propio tipo. Los dos artículos, en su texto vigente (última reforma DOF 13-11-2026):
 
 Código Penal Federal, artículo 140, primer párrafo:
 
@@ -221,7 +221,7 @@ Conocer estos problemas es el primer paso para proponer ajustes en procedimiento
 ## Referencias
 
 - Banco de México. (2019). *Informe anual sobre las infraestructuras de los mercados financieros 2018*. https://www.banxico.org.mx/publicaciones-y-prensa/informe-anual-sobre-las-infraestructuras-de-los-me/%7B47E2C88D-F4B1-1D34-2913-8E25F249E6F1%7D.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-03-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-11-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley de la Guardia Nacional* [Nueva ley DOF 16-07-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGN.pdf
 - Consejo de Europa. (2001). *Convenio sobre la Ciberdelincuencia* (Serie de Tratados Europeos n.º 185). https://rm.coe.int/1680081561
 - Federal Bureau of Investigation, Internet Crime Complaint Center. (2026). *2025 IC3 annual report*. https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf

@@ -179,7 +179,7 @@ Las redes informáticas se usan para sustraer y distribuir obras protegidas, y e
 
 El capítulo de programas de computación y bases de datos (arts. 101 a 114) es el que interesa al informático forense.
 
-Ley Federal del Derecho de Autor, artículos 101 y 102 (texto vigente, última reforma DOF 14-05-2026):
+Ley Federal del Derecho de Autor, artículos 101 y 102 (texto vigente, última reforma DOF 18-12-2026):
 
 > Artículo 101.- Se entiende por programa de computación la expresión original en cualquier forma, lenguaje o código, de un conjunto de instrucciones que, con una secuencia, estructura y organización determinada, tiene como propósito que una computadora o dispositivo realice una tarea o función específica.
 
@@ -255,7 +255,7 @@ Para obtener la información de una cuenta, el artículo 142 establece el **secr
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley en Materia de Telecomunicaciones y Radiodifusión* [Nueva ley DOF 16-07-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LMTR.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley Federal de Telecomunicaciones y Radiodifusión* [Ley abrogada DOF 16-07-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/abro/lftr/LFTR_abro.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Código de Comercio* [Última reforma DOF 14-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley Federal del Derecho de Autor* [Última reforma DOF 14-05-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley Federal del Derecho de Autor* [Última reforma DOF 18-12-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley de Instituciones de Crédito* [Última reforma DOF 14-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* [Última reforma DOF 14-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados* [Última reforma DOF 14-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf
