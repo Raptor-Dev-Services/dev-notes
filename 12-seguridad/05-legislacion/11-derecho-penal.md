@@ -36,7 +36,7 @@ Cada quien es, para los sistemas, una colección de números e identificadores r
 
 ## El Código Penal Federal y la informática
 
-El Código Penal Federal (CPF) es de 1931 y no tiene un capítulo único de "delitos informáticos". Las conductas relevantes están dispersas: algunas se crearon expresamente para la tecnología (el acceso ilícito a sistemas, de 1999) y otras mencionan los medios digitales como una forma más de cometer un delito clásico. Todos los artículos citados abajo son del texto vigente, con última reforma publicada en el DOF el 13 de marzo de 2026.
+El Código Penal Federal (CPF) es de 1931 y no tiene un capítulo único de "delitos informáticos". Las conductas relevantes están dispersas: algunas se crearon expresamente para la tecnología (el acceso ilícito a sistemas, de 1999) y otras mencionan los medios digitales como una forma más de cometer un delito clásico. Todos los artículos citados abajo son del texto vigente, con última reforma publicada en el DOF el 13 de noviembre de 2026.
 
 ### Pornografía de personas menores de edad
 
@@ -135,9 +135,9 @@ Tres lecturas prácticas:
 
 En los delitos contra los derechos de autor, el artículo 424 bis castiga a quien fabrica herramientas para desactivar protecciones de software:
 
-> II. A quien fabrique con fin de lucro un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, o
+> II. A quien fabrique, a escala comercial, un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, sin perjuicio de la pena que corresponda por otros delitos, o
 
-La pena es de tres a diez años de prisión y de dos mil a veinte mil días multa. Usar tecnología para saltarse controles técnicos tiene consecuencias penales, algo que conviene recordar cuando se habla de contenido "gratuito" en internet que en realidad está protegido.
+La pena es de cuatro a diez años de prisión y de dos mil a veinte mil días multa (la mínima era de tres hasta la reforma del 13 de noviembre de 2026). Usar tecnología para saltarse controles técnicos tiene consecuencias penales, algo que conviene recordar cuando se habla de contenido "gratuito" en internet que en realidad está protegido.
 
 ## Conductas frecuentes y su encuadre penal
 
@@ -207,7 +207,7 @@ El material indicaba que México era observador y estudiaba su adhesión, para l
 ## Referencias
 
 - Asamblea General de las Naciones Unidas. (2024). *Convención de las Naciones Unidas contra la Ciberdelincuencia* (resolución 79/243). Estado de firmas y ratificaciones en la Colección de Tratados de la ONU. https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-16&chapter=18&clang=_en
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley General de Acceso de las Mujeres a una Vida Libre de Violencia* (última reforma DOF 15-01-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión* (DOF 28-11-2025). https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPISDME.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* (última reforma DOF 14-11-2025). https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf

@@ -74,7 +74,7 @@ Iniciar una ley no es aprobarla: la iniciativa sigue el trámite que fija la Ley
 
 El Código Penal Federal define el delito en una línea:
 
-Código Penal Federal, artículo 7o., primer párrafo (texto vigente, última reforma DOF 13-03-2026):
+Código Penal Federal, artículo 7o., primer párrafo (texto vigente, última reforma DOF 13-11-2026):
 
 > Artículo 7o.- Delito es el acto u omisión que sancionan las leyes penales.
 
@@ -240,7 +240,7 @@ La propuesta de fondo del tema es sencilla: el éxito de una investigación fore
 ## Referencias
 
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Constitución Política de los Estados Unidos Mexicanos* [Última reforma DOF 07-10-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-03-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* [Última reforma DOF 13-11-2026]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Código Nacional de Procedimientos Penales* [Última reforma DOF 28-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2016). *Código Federal de Procedimientos Penales* [Abrogado por decreto DOF 05-03-2014; última reforma DOF 17-06-2016]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/abro/cfpp/CFPP_abro.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Ley de la Fiscalía General de la República* [Última reforma DOF 14-11-2025]. Diario Oficial de la Federación. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFGR.pdf

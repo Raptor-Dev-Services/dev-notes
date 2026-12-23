@@ -250,7 +250,7 @@ Reglas que ya se aplican a quien usa IA:
 |---|---|
 | LFPDPPP (DOF 14-11-2025) | Principios (art. 5), finalidad y nuevo consentimiento (art. 11), oposición al tratamiento automatizado sin intervención humana (art. 26, fr. II) |
 | LGPDPPSO (DOF 14-11-2025) | Lo mismo para el sector público: oposición al tratamiento automatizado (art. 41, fr. II) |
-| LFDA (DOF 14-05-2026) | Imagen y voz de las personas artistas, incluidos los resultados generados por IA (art. 87 y art. 118, fr. VII); programas de computación, incluidos los de IA (art. 102) |
+| LFDA (DOF 18-12-2026) | Imagen y voz de las personas artistas, incluidos los resultados generados por IA (art. 87 y art. 118, fr. VII); programas de computación, incluidos los de IA (art. 102) |
 
 Las leyes civil, laboral, de consumo y penal también aplican a quien causa un daño con IA.
 
@@ -334,7 +334,7 @@ El **proyecto final** del curso te pide evaluar un sistema de IA público con se
 
 ## Propiedad intelectual: lo que dice la ley mexicana
 
-La Ley Federal del Derecho de Autor (última reforma DOF 14-05-2026):
+La Ley Federal del Derecho de Autor (última reforma DOF 18-12-2026):
 
 - **Autor** es la persona física que ha creado una obra literaria y artística (art. 12).
 - Los **programas de computación**, incluidos los de inteligencia artificial, se protegen en los mismos términos que las obras literarias (art. 102).
@@ -515,7 +515,7 @@ Pasaste por seis preguntas. Llévalas contigo a cualquier sistema de IA que te t
 - Reglamento (UE) 2026/1744 del Parlamento Europeo y del Consejo, de 8 de julio de 2026, que modifica el Reglamento 2024/1689 (DO L de 24-07-2026).
 - Ley Federal de Protección de Datos Personales en Posesión de los Particulares, última reforma DOF 14-11-2025, arts. 5, 11 y 26.
 - Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, última reforma DOF 14-11-2025, art. 41.
-- Ley Federal del Derecho de Autor, última reforma DOF 14-05-2026, arts. 12, 87, 102, 103 y 118.
+- Ley Federal del Derecho de Autor, última reforma DOF 18-12-2026, arts. 12, 87, 102, 103 y 118.
 - Constitución Política de los Estados Unidos Mexicanos, texto vigente, última reforma DOF 07-10-2026, arts. 16 y 73.
 - Gaceta Parlamentaria, Cámara de Diputados, año XXIX, núm. 7105, 17-08-2026.
 - NIST (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1

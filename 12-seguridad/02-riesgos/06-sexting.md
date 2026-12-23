@@ -134,7 +134,7 @@ Aunque el sexting se perciba como algo aceptado en ciertos contextos, sus implic
 
 ## Referencias
 
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de marzo de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma publicada en el DOF el 13 de noviembre de 2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Ley General de Acceso de las Mujeres a una Vida Libre de Violencias*. https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf
 - CBC News. (2023, 21 de diciembre). *Dutch man who sexually extorted B.C. teen Amanda Todd given 6-year sentence in Netherlands*. https://www.cbc.ca/news/canada/british-columbia/netherlands-coban-todd-sentence-1.7066190
 - Flores Fernández, J. (2011, febrero). *Sexting, una práctica de riesgo*. PantallasAmigas. https://www.pantallasamigas.net/sexting-una-practica-de-riesgo/

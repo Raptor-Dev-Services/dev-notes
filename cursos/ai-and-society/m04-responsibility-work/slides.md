@@ -204,7 +204,7 @@ Fuente: Reglamento (UE) 2024/1689, art. 113, en la redacción dada por el Reglam
 - Eso **no significa vacío**: el derecho civil, el laboral, el de protección de datos, el de consumo y el penal ya existen y se aplican a quien usa un sistema.
 - Ejemplo de una regla ya vigente: el art. 87 de la Ley Federal del Derecho de Autor (reformado el 14-05-2026) protege la imagen y la voz de las personas artistas intérpretes, y esa protección abarca los resultados generados por sistemas de IA.
 
-Fuentes: CPEUM, texto vigente; Gaceta Parlamentaria, año XXIX, núm. 7105; LFDA, última reforma DOF 14-05-2026.
+Fuentes: CPEUM, texto vigente; Gaceta Parlamentaria, año XXIX, núm. 7105; LFDA, última reforma DOF 18-12-2026.
 
 <!--
 Verificar el estado a la fecha de la clase: puede haberse aprobado algo después de agosto de 2026. La búsqueda
@@ -472,7 +472,7 @@ Tarea: asignar los papeles en un sistema real de tu entorno (ver `tarea.md`).
 - Reglamento (UE) 2026/1744 del Parlamento Europeo y del Consejo, de 8 de julio de 2026 (modifica el Reglamento 2024/1689), art. 113 modificado.
 - Reglamento (UE) 2016/679 (RGPD), art. 22.
 - Ley Federal de Protección de Datos Personales en Posesión de los Particulares, última reforma DOF 14-11-2025, art. 26.
-- Ley Federal del Derecho de Autor, última reforma DOF 14-05-2026, art. 87.
+- Ley Federal del Derecho de Autor, última reforma DOF 18-12-2026, art. 87.
 - Constitución Política de los Estados Unidos Mexicanos, texto vigente, última reforma DOF 07-10-2026, art. 73.
 - Gaceta Parlamentaria, Cámara de Diputados, año XXIX, núm. 7105, 17-08-2026.
 - NIST (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1. https://doi.org/10.6028/NIST.AI.100-1

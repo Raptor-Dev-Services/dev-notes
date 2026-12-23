@@ -154,7 +154,7 @@ A medida que crecen los usuarios de internet y la sociedad de la información, e
 
 - Banco Interamericano de Desarrollo y Organización de los Estados Americanos. (2016). *Ciberseguridad: ¿estamos preparados en América Latina y el Caribe?* BID. https://publications.iadb.org/publications/spanish/viewer/Ciberseguridad-%C2%BFEstamos-preparados-en-Am%C3%A9rica-Latina-y-el-Caribe.pdf
 - Banco Interamericano de Desarrollo y Organización de los Estados Americanos. (2020). *Reporte Ciberseguridad 2020: riesgos, avances y el camino a seguir en América Latina y el Caribe*. BID. https://publications.iadb.org/es/reporte-ciberseguridad-2020-riesgos-avances-y-el-camino-a-seguir-en-america-latina-y-el-caribe
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2026). *Constitución Política de los Estados Unidos Mexicanos* (última reforma DOF 07-10-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (s. f.). *Código de Comercio* (texto vigente). https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (s. f.). *Ley de Instituciones de Crédito* (texto vigente). https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf

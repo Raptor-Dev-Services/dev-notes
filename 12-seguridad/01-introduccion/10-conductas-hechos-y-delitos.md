@@ -73,7 +73,7 @@ Pueden intervenir otros participantes, y la ley les asigna penas distintas segú
 
 Las sanciones van desde multas hasta la disolución. Esto no significa que toda empresa responda por cualquier delito informático de sus empleados; pero si una organización existe para cometer estas conductas, o las comete de forma encubierta, la ley ofrece los elementos para fincarle responsabilidad.
 
-> **Actualización al 2026:** desde 2014 el Código Nacional de Procedimientos Penales (art. 421) reconoce la responsabilidad penal autónoma de las personas jurídicas cuando el delito se comete a su nombre, en su beneficio o con sus medios y además hubo falta de debido control en la organización. El artículo 11 Bis del CPF (texto vigente, última reforma DOF 13-03-2026) enumera los delitos federales por los que se les pueden imponer consecuencias: incluye fraude, operaciones con recursos de procedencia ilícita y delitos contra derechos de autor, pero no los de acceso ilícito a sistemas (arts. 211 bis 1 a 7).
+> **Actualización al 2026:** desde 2014 el Código Nacional de Procedimientos Penales (art. 421) reconoce la responsabilidad penal autónoma de las personas jurídicas cuando el delito se comete a su nombre, en su beneficio o con sus medios y además hubo falta de debido control en la organización. El artículo 11 Bis del CPF (texto vigente, última reforma DOF 13-11-2026) enumera los delitos federales por los que se les pueden imponer consecuencias: incluye fraude, operaciones con recursos de procedencia ilícita y delitos contra derechos de autor, pero no los de acceso ilícito a sistemas (arts. 211 bis 1 a 7).
 
 ## Los elementos del delito y la conducta atípica
 
@@ -221,7 +221,7 @@ Gómez Sancha (2018, p. 24) describe las tensiones entre el avance tecnológico 
 
 Parada y Errecaborde (2018, pp. 22-25) proponen un abordaje integral del cibercrimen: la respuesta efectiva y jurídicamente sólida solo sale de combinar el conocimiento técnico con el jurídico. Ese trabajo conjunto resuelve más casos complejos y, de paso, fortalece al sistema de justicia, porque le da una base firme para perseguir y sancionar en el entorno digital.
 
-> **Actualización al 2026:** el Código Penal Federal citado en esta nota corresponde al texto vigente con última reforma publicada en el DOF el 13 de marzo de 2026, y el Código Nacional de Procedimientos Penales al texto con última reforma del 28 de noviembre de 2025 (Cámara de Diputados). El texto de Colima se reproduce como ejemplo de 2017 y puede haber cambiado.
+> **Actualización al 2026:** el Código Penal Federal citado en esta nota corresponde al texto vigente con última reforma publicada en el DOF el 13 de noviembre de 2026, y el Código Nacional de Procedimientos Penales al texto con última reforma del 28 de noviembre de 2025 (Cámara de Diputados). El texto de Colima se reproduce como ejemplo de 2017 y puede haber cambiado.
 
 ## Glosario
 
@@ -248,7 +248,7 @@ Parada y Errecaborde (2018, pp. 22-25) proponen un abordaje integral del cibercr
 
 - Albaladejo, M. (1955). El hecho jurídico. *Revista de la Facultad de Derecho (Universidad de Oviedo)*, *III*(73), 346-381. https://hdl.handle.net/10651/5225
 - Cámara de Diputados. (2019, 21 de mayo). *Proponen un Código Penal Único que ponga fin al caos jurídico* (Boletín 1677). http://www5.diputados.gob.mx/index.php/esl/Comunicacion/Boletines/2019/Mayo/21/1677-Proponen-un-Codigo-Penal-Unico-que-ponga-fin-al-caos-juridico
-- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (Última reforma DOF 13-03-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
+- Cámara de Diputados del H. Congreso de la Unión. (2026). *Código Penal Federal* (Última reforma DOF 13-11-2026). https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2025). *Código Nacional de Procedimientos Penales* (Última reforma DOF 28-11-2025). https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf
 - Cámara de Diputados del H. Congreso de la Unión. (2022). *Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes* (Última reforma DOF 20-12-2022). https://www.diputados.gob.mx/LeyesBiblio/pdf/LNSIJPA.pdf
 - ComputerHoy.com. (2019). *¿Qué es ingeniería social?* [Video]. YouTube. https://youtu.be/N6S0JUeBWFw
